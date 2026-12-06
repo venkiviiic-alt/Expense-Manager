@@ -1,0 +1,14 @@
+# Maven generated files
+target/
+
+# Application packaging folders
+package-input/
+app-image/
+installer/
+
+# Java compiled files
+*.class
+
+# IDE temporary files
+.idea/
+dependency-reduced-pom.xml
