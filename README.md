@@ -54,3 +54,4 @@ The installer bundles the Java runtime, so a separate Java installation is not r
 ## Author
 
 Developed as a personal Java desktop application project.
+This project was developed to practise Java desktop application development and version control using Git.
